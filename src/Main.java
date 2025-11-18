@@ -7,6 +7,7 @@ public class Main {
         Scanner scan = new Scanner(System.in);
         Database db = null;
         try {
+
             db = Database.getIstance();
         } catch (SQLException e) {
             System.err.println("Errore connessione DB: " + e.getMessage());
